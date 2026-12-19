@@ -6,12 +6,12 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="86"/>
         <source>Saving the canvas…</source>
-        <translation type="unfinished"></translation>
+        <translation>캔버스를 저장하는 중…</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="125"/>
         <source>Clearing the canvas…</source>
-        <translation type="unfinished"></translation>
+        <translation>캔버스를 지우는 중…</translation>
     </message>
 </context>
 </TS>
